@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Professional Resume Builder</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Professional Resume Builder</h1>
+      <p class="subtitle">Create, preview and export a polished resume — no account required.</p>
+    </header>
+
+    <main class="main-grid">
+      <section class="panel panel-form" aria-labelledby="form-title">
+        <h2 id="form-title">Your Details</h2>
+
+        <div class="row">
+          <label>Full Name
+            <input id="name" type="text" placeholder="Jane Doe" />
+          </label>
+          <label>Professional Title
+            <input id="title" type="text" placeholder="Frontend Developer" />
+          </label>
+        </div>
+
+        <div class="row">
+          <label>Email
+            <input id="email" type="email" placeholder="jane@example.com" />
+          </label>
+          <label>Phone
+            <input id="phone" type="text" placeholder="+1 555 555 5555" />
+          </label>
+        </div>
+
+        <label>Location
+          <input id="location" type="text" placeholder="City, Country" />
+        </label>
+
+        <label>Website / Portfolio
+          <input id="website" type="text" placeholder="portfolio.example.com" />
+        </label>
+
+        <label>Professional Summary
+          <textarea id="summary" placeholder="Two to three concise sentences about your most relevant skills and achievements."></textarea>
+        </label>
+
+        <label>Skills (comma separated)
+          <input id="skills" type="text" placeholder="JavaScript, React, Node.js" />
+        </label>
+
+        <div class="section-inline">
+          <h3>Experience</h3>
+          <button id="addExp" class="btn small">Add experience</button>
+        </div>
+        <div id="expList" class="list"></div>
+
+        <div class="section-inline">
+          <h3>Education</h3>
+          <button id="addEdu" class="btn small">Add education</button>
+        </div>
+        <div id="eduList" class="list"></div>
+
+        <div class="controls">
+          <select id="templateSelect" title="Choose template">
+            <option value="modern">Modern (default)</option>
+            <option value="classic">Classic</option>
+            <option value="compact">Compact</option>
+          </select>
+          <button id="exportPdf" class="btn">Export PDF</button>
+          <button id="exportJson" class="btn ghost">Export JSON</button>
+          <button id="downloadHtml" class="btn ghost">Download HTML</button>
+          <button id="clear" class="btn ghost">Clear</button>
+        </div>
+
+        <footer class="small">
+          Tip: Use the template selector to change layout. PDF export uses your browser's print dialog for best compatibility.
+        </footer>
+      </section>
+
+      <section class="panel panel-preview" aria-labelledby="preview-title">
+        <div class="preview-header">
+          <h2 id="preview-title">Live Preview</h2>
+          <div class="template-badge" id="templateBadge">Template: Modern</div>
+        </div>
+
+        <article id="preview" class="preview modern">
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>Generated with ❤️ — Professional Resume Builder</div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

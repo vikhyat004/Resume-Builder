@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "template": "modern",
+    "generatedAt": "2025-11-13T00:00:00Z"
+  },
+  "name": "Name",
+  "title": "Frontend Developer",
+  "contact": {
+    "email": "jane@example.com",
+    "phone": "9999999999",
+    "location": "City, Country",
+    "website": "portfolio.example.com"
+  },
+  "summary": "Results-driven frontend developer with 4+ years building accessible web applications.",
+  "skills": [
+    "JavaScript",
+    "React",
+    "CSS",
+    "Accessibility"
+  ],
+  "experience": [
+    {
+      "role": "Frontend Developer \u2014 Acme Corp",
+      "dates": "2021 \u2014 Present",
+      "desc": "Led UI revamp; improved load times by 30%."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Sc. Computer Science \u2014 University",
+      "dates": "2016 \u2014 2020",
+      "desc": "Graduated with honors."
+    }
+  ]
+}
